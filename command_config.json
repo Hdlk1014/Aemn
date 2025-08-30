@@ -1,0 +1,92 @@
+
+{
+  "commands": {
+    "تسس": {
+      "enabled": true,
+      "emote": "emote-snake",
+      "message": "🐍 {user} افعى {target}! تسسسس 🐍",
+      "restricted": true,
+      "cooldown": 5,
+      "description": "تنفيذ حركة الأفعى على المستخدم المحدد"
+    },
+    "بوكس": {
+      "enabled": true,
+      "user_emote": "emote-superpunch",
+      "target_emote": "emoji-dizzy",
+      "target_emote_repeat": 2,
+      "target_emote_delay": 4.1,
+      "message": "🥊 {user} لكم {target} بقوة! KO! 💫🥴",
+      "restricted": true,
+      "cooldown": 10,
+      "description": "ملاكمة المستخدم المحدد"
+    },
+    "اسحر": {
+      "enabled": true,
+      "user_emote": "emote-pose7",
+      "duration": 20,
+      "height_offset": 8.0,
+      "radius": 3.0,
+      "speed": 0.5,
+      "update_interval": 0.5,
+      "message": "🧙‍♂️ {user} يستخدم السحر على {target}! ✨🔮",
+      "restricted": true,
+      "cooldown": 30,
+      "description": "استخدام السحر لتحريك المستخدم نفسياً"
+    }
+  },
+  "teleport": {
+    "double_click_enabled": true,
+    "click_timeout": 2.0,
+    "distance_threshold": 1.0,
+    "allowed_users": ["cut_e"],
+    "teleport_emotes": ["emote-teleporting", "emote-magic", "emote-float", "dance-tiktok10"],
+    "success_message": "⚡ {user} استخدم التليبورت السريع! 🌟"
+  },
+  "hearts": {
+    "h_command": {
+      "enabled": true,
+      "amount": 20,
+      "delay": 0.05,
+      "message": "💕 تم إرسال {amount} قلب لـ {target}!",
+      "restricted": true
+    },
+    "r_command": {
+      "enabled": true,
+      "delay": 0.1,
+      "message": "💖 تم إرسال القلوب لـ {count} مستخدم بواسطة {user}!"
+    }
+  },
+  "positions": {
+    "وسط": {"x": 7, "y": 5.5, "z": 15},
+    "فوق": {"x": 10, "y": 15.25, "z": 7},
+    "تحت": {"x": 2, "y": 0, "z": 13},
+    "k2": {"x": 10.5, "y": 12.9, "z": 3.5}
+  },
+  "swing": {
+    "enabled": true,
+    "positions_count": 3,
+    "position_delay": 0.3,
+    "cycle_delay": 0.2,
+    "status_interval": 10,
+    "message": "🎢 {target} استمتع بالأرجحة! العدد: {count}",
+    "restricted": true
+  },
+  "freeze": {
+    "enabled": true,
+    "check_interval": 0.5,
+    "distance_tolerance": 0.5,
+    "restricted": true
+  },
+  "floss": {
+    "enabled": true,
+    "duration": 21.329661,
+    "auto_restart": true,
+    "delay_after_error": 25
+  },
+  "general": {
+    "bot_home_position": {"x": 17.0, "y": 0.0, "z": 22.5},
+    "default_emote_duration": 3.0,
+    "max_connection_retries": 10,
+    "reconnect_delay_base": 10
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "commands": {
+    "attack": {
+      "enabled": true,
+      "single_round": true,
+      "cooldown": 30,
+      "description": "أمر الهجوم"
+    },
+    "follow": {
+      "enabled": true,
+      "require_name_mention": true,
+      "admin_only": false,
+      "description": "أمر التتبع"
+    },
+    "stop_follow": {
+      "enabled": true,
+      "all_users_allowed": true,
+      "description": "أمر إيقاف التتبع"
+    },
+    "hearts": {
+      "enabled": true,
+      "amount": 20,
+      "delay": 0.05,
+      "description": "أمر إرسال القلوب"
+    },
+    "teleport": {
+      "enabled": true,
+      "triple_click": true,
+      "timeout": 3.0,
+      "description": "أوامر النقل"
+    },
+    "questions": {
+      "enabled": true,
+      "timeout": 30,
+      "auto_mode": false,
+      "description": "نظام الأسئلة"
+    }
+  },
+  "systems": {
+    "vip": {
+      "enabled": true,
+      "auto_activate": true,
+      "cost": 100,
+      "duration_days": 30
+    },
+    "colors": {
+      "enabled": true,
+      "user_custom": true,
+      "total_colors": 60
+    },
+    "ai_brain": {
+      "enabled": true,
+      "learning_mode": true,
+      "auto_responses": true
+    },
+    "admin_system": {
+      "enabled": true,
+      "auto_permissions": true
+    }
+  },
+  "bot_behavior": {
+    "auto_greet": true,
+    "auto_floss": true,
+    "response_delay": 0.5,
+    "max_retries": 10,
+    "home_position": {
+      "x": 17.0,
+      "y": 0.0,
+      "z": 22.5
+    }
+  },
+  "security": {
+    "spam_protection": true,
+    "command_cooldown": 2,
+    "max_commands_per_minute": 10
+  }
+}

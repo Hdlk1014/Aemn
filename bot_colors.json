@@ -1,0 +1,381 @@
+{
+  "colors": {
+    "احمر": "#FF0000",
+    "ازرق": "#0000FF",
+    "اخضر": "#00FF00",
+    "اصفر": "#FFFF00",
+    "برتقالي": "#FFA500",
+    "بنفسجي": "#800080",
+    "زهري": "#FFC0CB",
+    "ابيض": "#FFFFFF",
+    "اسود": "#000000",
+    "ذهبي": "#FFD700",
+    "فضي": "#C0C0C0",
+    "بني": "#A52A2A",
+    "رمادي": "#808080",
+    "تركوازي": "#40E0D0",
+    "برونزي": "#CD7F32",
+    "أحمر": "#FF0000",
+    "أخضر": "#00FF00",
+    "أزرق": "#0000FF",
+    "أصفر": "#FFFF00",
+    "وردي": "#FFC0CB",
+    "أسود": "#000000",
+    "أبيض": "#FFFFFF",
+    "فيروزي": "#40E0D0",
+    "كحلي": "#000080",
+    "زيتوني": "#808000",
+    "قرمزي": "#DC143C",
+    "لافندر": "#E6E6FA",
+    "كريمي": "#FFFDD0",
+    "خوخي": "#FFCBA4",
+    "أحمر فاتح": "#FF6B6B",
+    "أحمر غامق": "#8B0000",
+    "أحمر وردي": "#FF1493",
+    "أحمر برتقالي": "#FF4500",
+    "قرمزي فاتح": "#FF6347",
+    "أحمر كرز": "#DE3163",
+    "أحمر ياقوتي": "#E0115F",
+    "أزرق فاتح": "#87CEEB",
+    "أزرق غامق": "#00008B",
+    "أزرق سماوي": "#87CEFA",
+    "أزرق ملكي": "#4169E1",
+    "أزرق بحري": "#000080",
+    "أزرق فيروزي": "#008B8B",
+    "أزرق صافي": "#1E90FF",
+    "أخضر فاتح": "#90EE90",
+    "أخضر غامق": "#006400",
+    "أخضر ليموني": "#32CD32",
+    "أخضر زمردي": "#50C878",
+    "أخضر نعناعي": "#98FB98",
+    "أخضر زيتوني": "#9ACD32",
+    "أخضر غابات": "#228B22",
+    "أصفر فاتح": "#FFFFE0",
+    "أصفر غامق": "#FFD700",
+    "أصفر ليموني": "#FFFACD",
+    "أصفر ذهبي": "#DAA520",
+    "أصفر شمسي": "#FFF8DC",
+    "أصفر كناري": "#FFFF99",
+    "بنفسجي فاتح": "#DDA0DD",
+    "بنفسجي غامق": "#4B0082",
+    "وردي فاتح": "#FFB6C1",
+    "وردي غامق": "#C71585",
+    "وردي ساخن": "#FF69B4",
+    "أرجواني": "#9370DB",
+    "بنفسجي ملكي": "#663399",
+    "بيج": "#F5F5DC",
+    "قمحي": "#F5DEB3",
+    "رملي": "#F4A460",
+    "تان": "#D2B48C",
+    "كستنائي": "#800000",
+    "شوكولاتي": "#D2691E",
+    "كاكاو": "#7B3F00",
+    "نحاسي": "#B87333",
+    "بلاتيني": "#E5E4E2",
+    "تيتانيوم": "#878681",
+    "حديدي": "#71797E",
+    "أكوا": "#00FFFF",
+    "سيان": "#00FFFF",
+    "تيل": "#008080",
+    "بحري": "#003366",
+    "لؤلؤي": "#EAE0C8",
+    "مرجاني": "#FF7F50",
+    "سلموني": "#FA8072",
+    "خوخي فاتح": "#FFDAB9",
+    "مشمشي": "#FFCCCB",
+    "نعناعي": "#F0FFFF",
+    "ثلجي": "#FFFAFA",
+    "جليدي": "#F0F8FF",
+    "نيون أخضر": "#39FF14",
+    "نيون وردي": "#FF10F0",
+    "نيون أزرق": "#1B03A3",
+    "نيون أصفر": "#DFFF00",
+    "عاجي": "#FFFFF0",
+    "كتاني": "#FAF0E6",
+    "دخاني": "#708090",
+    "رصاصي": "#2F4F4F"
+  },
+  "current_color": "#40E0D0",
+  "color_history": [
+    {
+      "action": "change_color",
+      "old_color": "",
+      "new_color": "#FFC0CB",
+      "color_name": "زهري",
+      "admin": "cut_e",
+      "timestamp": "2025-08-18T21:25:38.281075"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFC0CB",
+      "new_color": "#FFFF00",
+      "color_name": "اصفر",
+      "admin": "cut_e",
+      "timestamp": "2025-08-18T21:26:46.189320"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFFF00",
+      "new_color": "#00FF00",
+      "color_name": "اخضر",
+      "admin": "cut_e",
+      "timestamp": "2025-08-18T23:15:44.128892"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#00FF00",
+      "new_color": "#FFFF00",
+      "color_name": "اصفر",
+      "admin": "cut_e",
+      "timestamp": "2025-08-19T05:09:19.681902"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFFF00",
+      "new_color": "#0000FF",
+      "color_name": "ازرق",
+      "admin": "cut_e",
+      "timestamp": "2025-08-19T05:25:56.819055"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#0000FF",
+      "new_color": "#FF0000",
+      "color_name": "احمر",
+      "admin": "cut_e",
+      "timestamp": "2025-08-19T05:26:05.791752"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FF0000",
+      "new_color": "#40E0D0",
+      "color_name": "تركوازي",
+      "admin": "cut_e",
+      "timestamp": "2025-08-19T05:26:13.932152"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#40E0D0",
+      "new_color": "#FFFF00",
+      "color_name": "اصفر",
+      "admin": "cut_e",
+      "timestamp": "2025-08-19T05:58:09.046570"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFFF00",
+      "new_color": "#FFFAFA",
+      "color_name": "ثلجي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-19T19:36:07.985955"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFFAFA",
+      "new_color": "#F0F8FF",
+      "color_name": "جليدي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-19T19:36:24.297447"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#F0F8FF",
+      "new_color": "#708090",
+      "color_name": "دخاني",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-19T19:36:31.792951"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#708090",
+      "new_color": "#FAF0E6",
+      "color_name": "كتاني",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-19T19:36:41.983456"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FAF0E6",
+      "new_color": "#00FFFF",
+      "color_name": "أكوا",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-19T19:37:01.858402"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#00FFFF",
+      "new_color": "#000080",
+      "color_name": "أزرق بحري",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-19T19:37:37.819364"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#000080",
+      "new_color": "#40E0D0",
+      "color_name": "فيروزي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-19T19:38:07.189087"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#40E0D0",
+      "new_color": "#FFFAFA",
+      "color_name": "ثلجي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-25T18:53:19.607431"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFFAFA",
+      "new_color": "#FFD700",
+      "color_name": "ذهبي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-25T18:53:29.492584"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFD700",
+      "new_color": "#FFFFFF",
+      "color_name": "ابيض",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-25T18:53:59.956650"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFFFFF",
+      "new_color": "#FFC0CB",
+      "color_name": "وردي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-25T18:56:47.131930"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFC0CB",
+      "new_color": "#FFA500",
+      "color_name": "برتقالي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-25T19:35:07.321705"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFA500",
+      "new_color": "#FFFAFA",
+      "color_name": "ثلجي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-25T19:40:35.420934"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFFAFA",
+      "new_color": "#FF0000",
+      "color_name": "احمر",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-25T19:41:55.226227"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FF0000",
+      "new_color": "#000000",
+      "color_name": "اسود",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-25T19:42:00.649518"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#000000",
+      "new_color": "#C0C0C0",
+      "color_name": "فضي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-25T19:42:05.502942"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#C0C0C0",
+      "new_color": "#40E0D0",
+      "color_name": "تركوازي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-26T13:57:33.242171"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#40E0D0",
+      "new_color": "#FFFAFA",
+      "color_name": "ثلجي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-26T20:49:49.940304"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFFAFA",
+      "new_color": "#FF0000",
+      "color_name": "احمر",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-26T20:56:19.834376"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FF0000",
+      "new_color": "#FFC0CB",
+      "color_name": "وردي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-26T20:58:40.924870"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFC0CB",
+      "new_color": "#FFFAFA",
+      "color_name": "ثلجي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-27T22:01:02.310752"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFFAFA",
+      "new_color": "#FFFAFA",
+      "color_name": "ثلجي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-29T17:56:31.471382"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFFAFA",
+      "new_color": "#FFD700",
+      "color_name": "ذهبي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-30T16:12:54.515348"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFD700",
+      "new_color": "#FFC0CB",
+      "color_name": "وردي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-30T16:12:59.836990"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFC0CB",
+      "new_color": "#FFFAFA",
+      "color_name": "ثلجي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-30T16:13:02.589934"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#FFFAFA",
+      "new_color": "#00FF00",
+      "color_name": "اخضر",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-30T16:13:15.986257"
+    },
+    {
+      "action": "change_color",
+      "old_color": "#00FF00",
+      "new_color": "#40E0D0",
+      "color_name": "تركوازي",
+      "admin": "1Sweetei1",
+      "timestamp": "2025-08-30T16:17:11.947131"
+    }
+  ]
+}

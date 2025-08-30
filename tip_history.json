@@ -1,0 +1,62 @@
+{
+  "individual_tips": [
+    {
+      "sender": "1Sweetei1",
+      "receiver": "HR._.BT",
+      "amount": 5,
+      "item_type": "earned_gold",
+      "timestamp": "2025-08-17T17:26:19.497100",
+      "type": "individual"
+    },
+    {
+      "sender": "Muny16",
+      "receiver": "HR._.BT",
+      "amount": 5,
+      "item_type": "earned_gold",
+      "timestamp": "2025-08-18T09:49:55.513627",
+      "type": "individual"
+    }
+  ],
+  "mass_tips": [
+    {
+      "sender": "cut_e",
+      "recipients": [
+        "HR._.BT"
+      ],
+      "recipients_count": 1,
+      "amount_per_user": 100,
+      "total_amount": 100,
+      "item_type": "gold_bar_1",
+      "timestamp": "2025-08-17T17:23:44.768338",
+      "type": "mass"
+    },
+    {
+      "sender": "cut_e",
+      "recipients": [
+        "HR._.BT",
+        "1Sweetei1"
+      ],
+      "recipients_count": 2,
+      "amount_per_user": 1,
+      "total_amount": 2,
+      "item_type": "gold_bar_1",
+      "timestamp": "2025-08-17T17:26:48.246888",
+      "type": "mass"
+    }
+  ],
+  "total_sent": 112,
+  "stats": {
+    "cut_e": {
+      "total_sent": 102,
+      "tips_count": 2
+    },
+    "1Sweetei1": {
+      "total_sent": 5,
+      "tips_count": 1
+    },
+    "Muny16": {
+      "total_sent": 5,
+      "tips_count": 1
+    }
+  }
+}

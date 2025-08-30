@@ -1,0 +1,43 @@
+{
+  "vip_members": {
+    "cut_e": {
+      "expiry_date": "2125-07-24T17:19:11.564355",
+      "purchase_date": "2025-08-17T17:19:11.564369",
+      "gold_paid": 0,
+      "permanent": true
+    },
+    "Muny16": {
+      "expiry_date": "2025-09-17T20:23:56.305688",
+      "purchase_date": "2025-08-18T20:23:56.305688",
+      "gold_paid": 0,
+      "added_by_admin": true,
+      "admin": "cut_e"
+    },
+    "0_RAWAN_0": {
+      "expiry_date": "2025-09-17T21:46:55.545277",
+      "purchase_date": "2025-08-18T21:46:55.545277",
+      "gold_paid": 0,
+      "added_by_admin": true,
+      "admin": "cut_e"
+    }
+  },
+  "pending_purchases": {},
+  "purchase_history": [
+    {
+      "username": "Muny16",
+      "gold_amount": 0,
+      "purchase_date": "2025-08-18T20:23:56.305688",
+      "expiry_date": "2025-09-17T20:23:56.305688",
+      "admin_action": true,
+      "admin": "cut_e"
+    },
+    {
+      "username": "0_RAWAN_0",
+      "gold_amount": 0,
+      "purchase_date": "2025-08-18T21:46:55.545277",
+      "expiry_date": "2025-09-17T21:46:55.545277",
+      "admin_action": true,
+      "admin": "cut_e"
+    }
+  ]
+}

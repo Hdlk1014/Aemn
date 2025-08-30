@@ -1,0 +1,83 @@
+{
+  "user_preferences": {
+    "cut_e": {
+      "favorite_topics": {},
+      "communication_style": "ودود",
+      "interaction_count": 42,
+      "last_seen": "2025-08-18T08:59:30.220419",
+      "personality_traits": [
+        "رومانسي"
+      ]
+    },
+    "w__wbas__far": {
+      "favorite_topics": {},
+      "communication_style": "ودود",
+      "interaction_count": 2,
+      "last_seen": "2025-08-17T16:27:14.300384",
+      "personality_traits": []
+    },
+    "s.ui": {
+      "favorite_topics": {},
+      "communication_style": "ودود",
+      "interaction_count": 10,
+      "last_seen": "2025-08-18T08:59:26.967840",
+      "personality_traits": []
+    }
+  },
+  "conversation_memory": {
+    "cut_e": [
+      "ليان ما هو اسمي",
+      "ليان كيف حالك",
+      "ولكم ممتي",
+      "قولي لها اسمك",
+      "لا قولي اسمي سارة",
+      "اسأليها عن اسمك",
+      "لا قولي لها ايش اسمي",
+      "هسا هي بوضعية التعلم",
+      "عشان هيك بتحكي كثير",
+      "ذكاء توقف"
+    ],
+    "w__wbas__far": [
+      "ليان أسمي بسمة",
+      "ليش سميتها ليان"
+    ],
+    "s.ui": [
+      "ها",
+      "او",
+      "تو",
+      "ساره",
+      "يا",
+      "حاول تبيعه",
+      "شنو اسمي",
+      "عا",
+      "متت 🤣",
+      "متت ويت"
+    ]
+  },
+  "smart_patterns": {
+    "تعلم_اسماء": {},
+    "تذكر_معلومات": {},
+    "تحليل_سلوك": {},
+    "توقع_احتياجات": {},
+    "custom_knowledge": {
+      "cut_e": [
+        {
+          "knowledge": "انتي حلوة",
+          "timestamp": "2025-08-18T08:50:25.788463",
+          "category": "عام"
+        },
+        {
+          "knowledge": "ارسال تيبس تعني تحديد المبلغ المطلوب وارساله",
+          "timestamp": "2025-08-18T10:13:58.193292",
+          "category": "عام"
+        },
+        {
+          "knowledge": "لون السماء ازرق",
+          "timestamp": "2025-08-18T10:23:55.310788",
+          "category": "ألوان"
+        }
+      ]
+    }
+  },
+  "last_update": "2025-08-18T10:23:55.310808"
+}

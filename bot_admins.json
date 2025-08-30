@@ -1,0 +1,21 @@
+{
+  "super_admin": "1Sweetei1",
+  "admins": [
+    "0r4p",
+    "ZO._.RO"
+  ],
+  "admin_history": [
+    {
+      "action": "add",
+      "admin": "0r4p",
+      "by": "1Sweetei1",
+      "timestamp": "2025-08-30T16:13:36.164413"
+    },
+    {
+      "action": "add",
+      "admin": "ZO._.RO",
+      "by": "1Sweetei1",
+      "timestamp": "2025-08-30T16:14:56.560067"
+    }
+  ]
+}

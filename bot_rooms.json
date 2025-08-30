@@ -1,0 +1,54 @@
+{
+  "rooms": {
+    "المثال": {
+      "room_id": "64862e0f2c8cb9ca3a3bf247",
+      "room_link": "https://highrise.game/room/64862e0f2c8cb9ca3a3bf247",
+      "added_by": "1Sweetei1",
+      "added_at": "2024-01-01T00:00:00",
+      "transfer_count": 0,
+      "description": "غرفة تجريبية للاختبار"
+    },
+    "تعارف": {
+      "room_id": "68a57c2eac09a41eda1815e9",
+      "room_link": "https://high.rs/room?id=655d09db31a6514975bb729f&invite_id=68a57c2eac09a41eda1815e9",
+      "added_by": "1Sweetei1",
+      "added_at": "2025-08-20T07:46:18.465798",
+      "transfer_count": 3,
+      "description": "غرفة تعارف"
+    }
+  },
+  "transfer_history": [
+    {
+      "action": "user_transferred",
+      "user": "1Sweetei1",
+      "target_room": "تعارف",
+      "by": "1Sweetei1",
+      "type": "self",
+      "timestamp": "2025-08-20T07:46:52.817285"
+    },
+    {
+      "action": "user_transferred",
+      "user": "1Sweetei1",
+      "target_room": "تعارف",
+      "by": "1Sweetei1",
+      "type": "self",
+      "timestamp": "2025-08-20T07:53:17.617828"
+    },
+    {
+      "action": "room_viewed",
+      "user": "1Sweetei1",
+      "target_room": "تعارف",
+      "by": "1Sweetei1",
+      "type": "view",
+      "timestamp": "2025-08-20T07:55:54.618891"
+    },
+    {
+      "action": "user_transferred",
+      "user": "1Sweetei1",
+      "target_room": "تعارف",
+      "by": "1Sweetei1",
+      "type": "admin",
+      "timestamp": "2025-08-20T07:59:55.854414"
+    }
+  ]
+}
